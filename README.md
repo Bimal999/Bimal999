@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Bimal Khanal
 
-🎓 Computer Engineering Graduate (Anna University, 2022)  
+🎓 Computer Engineering 
 💻 Passionate about AI, Machine Learning, and Web Development  
 📈 I love building data-driven projects that solve real-world problems.
 
